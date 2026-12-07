@@ -2,7 +2,7 @@
 
 A case-study project that finds where shoppers leave the purchase funnel, who abandons most, and how much revenue is at risk. Built with Excel and SQL.
 
-![Dashboard](images/dashboard.png)
+![Dashboard](dashboard.png)
 
 ## Key results
 - 985 sessions analysed (October 2025) after cleaning
